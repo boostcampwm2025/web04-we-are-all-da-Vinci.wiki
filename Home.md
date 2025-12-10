@@ -36,10 +36,11 @@
 <table>
   <tbody>
     <tr>
-      <td align="center"><b>J178</b></td>
-      <td align="center"><b>J209</b></td>
+      <td align="center"><b>J023</b></td>
+      <td align="center"><b>J030</b></td>
+      <td align="center"><b>J068</b></td>
+      <td align="center"><b>J256</b></td>
       <td align="center"><b>J271</b></td>
-      <td align="center"><b>J290</b></td>
     </tr>
     <tr>
       <td align="center">
@@ -55,20 +56,20 @@
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/cjy3458">
-          <img src="https://avatars.githubusercontent.com/u/81355787?v=4" width="120px;" alt=""/><br />
+        <a href="">
+          <img src="" width="120px;" alt=""/><br />
           <b>dylan</b>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/mindaaaa">
+        <a href="">
           <img src="" width="120px;" alt=""/><br />
           <b>Miji</b>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/mindaaaa">
-          <img src="" width="120px;" alt=""/><br />
+        <a href="https://github.com/cjy3458">
+          <img src="https://github.com/user-attachments/assets/fc5e505d-2dc7-451f-8083-c172bfc62423" width="120px;" alt=""/><br />
           <b>HANNI</b>
         </a>
       </td>
