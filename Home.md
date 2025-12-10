@@ -57,7 +57,7 @@
       </td>
       <td align="center">
         <a href="">
-          <img src="" width="120px;" alt=""/><br />
+          <img src="https://avatars.githubusercontent.com/u/112786665?v=4" width="120px;" alt=""/><br />
           <b>dylan</b>
         </a>
       </td>
