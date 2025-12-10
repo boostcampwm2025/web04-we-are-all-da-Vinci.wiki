@@ -11,6 +11,7 @@
 
 ## 목차
 
+
 - [주요 기능](#주요-기능)
 - [팀원 소개](#팀원-소개)
 - [프로젝트 구조](#프로젝트-구조)
@@ -57,7 +58,7 @@
       </td>
       <td align="center">
         <a href="https://github.com/oesnuj">
-          <img src="https://avatars.githubusercontent.com/u/112786665?v=4" width="120px;" alt=""/><br />
+          <img src="https://github.com/user-attachments/assets/2e2e5951-93fa-4665-bff6-3aedc0d2b1b3" width="120px;" alt=""/><br />
           <b>dylan</b>
         </a>
       </td>
