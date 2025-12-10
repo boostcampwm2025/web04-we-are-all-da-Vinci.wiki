@@ -44,8 +44,8 @@
     </tr>
     <tr>
       <td align="center">
-        <a href="https://github.com/openLeeWorld">
-          <img src="" width="120px;" alt=""/><br />
+        <a href="https://github.com/avocado8">
+          <img width="120px;" alt="image" src="https://github.com/user-attachments/assets/d36b8a8f-8a7c-4408-b9ba-dff4f59c25cf" /><br />
           <b>Miji</b>
         </a>
       </td>
