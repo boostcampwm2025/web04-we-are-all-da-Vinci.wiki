@@ -46,13 +46,13 @@
       <td align="center">
         <a href="https://github.com/openLeeWorld">
           <img src="" width="120px;" alt=""/><br />
-          <b>DK</b>
+          <b>Miji</b>
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/tomass22">
+        <a href="https://github.com/kwon204">
           <img src="" width="120px;" alt=""/><br />
-          <b>Arser</b>
+          <b>DK</b>
         </a>
       </td>
       <td align="center">
@@ -64,7 +64,7 @@
       <td align="center">
         <a href="">
           <img src="" width="120px;" alt=""/><br />
-          <b>Miji</b>
+          <b>Arser</b>
         </a>
       </td>
       <td align="center">
