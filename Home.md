@@ -62,8 +62,8 @@
         </a>
       </td>
       <td align="center">
-        <a href="">
-          <img src="" width="120px;" alt=""/><br />
+        <a href="https://github.com/joarthvr">
+          <img src="https://avatars.githubusercontent.com/u/58281476?v=4" width="120px;" alt=""/><br />
           <b>Arthur</b>
         </a>
       </td>
