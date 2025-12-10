@@ -64,7 +64,7 @@
       <td align="center">
         <a href="">
           <img src="" width="120px;" alt=""/><br />
-          <b>Arser</b>
+          <b>Arthur</b>
         </a>
       </td>
       <td align="center">
