@@ -1,1 +1,108 @@
-Welcome to the web04-boostcamp wiki!
+<img src="https://i.pinimg.com/originals/e1/7a/b9/e17ab9681bec36303a67cd0e13a7b170.gif" alt="배너"  width=1280>
+
+# OO 프로젝트(미정)
+
+## 프로젝트 소개
+
+> [!NOTE]
+> OO를 해보자(미정)
+
+---
+
+## 목차
+
+- [주요 기능](#주요-기능)
+- [팀원 소개](#팀원-소개)
+- [프로젝트 구조](#프로젝트-구조)
+- [기술 스택](#기술-스택)
+- [프로젝트 일정](#프로젝트-일정)
+
+---
+
+## 주요 기능
+
+| 카테고리   | 기능                          |
+| ---------- | ----------------------------- |
+| **OO** | OO |
+| **OO** | OO |
+| **OO** | OO   |
+| **OO**   | OO |
+| **OO**     | OO |
+
+---
+
+## 팀원 소개
+
+<table>
+  <tbody>
+    <tr>
+      <td align="center"><b>J178</b></td>
+      <td align="center"><b>J209</b></td>
+      <td align="center"><b>J271</b></td>
+      <td align="center"><b>J290</b></td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/openLeeWorld">
+          <img src="" width="120px;" alt=""/><br />
+          <b>DK</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/tomass22">
+          <img src="" width="120px;" alt=""/><br />
+          <b>Arser</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/cjy3458">
+          <img src="https://avatars.githubusercontent.com/u/81355787?v=4" width="120px;" alt=""/><br />
+          <b>dylan</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/mindaaaa">
+          <img src="" width="120px;" alt=""/><br />
+          <b>Miji</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/mindaaaa">
+          <img src="" width="120px;" alt=""/><br />
+          <b>HANNI</b>
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### 우리 팀 소개
+
+팀명 : 캠핑왔어?⛺ <br><br>
+부스트캠프에서 진짜 캠프처럼 즐겁게 프로젝트를 해보자!.<br>
+큰 목표를 향해 천천히, 하지만 꾸준히 나아가고 있습니다!
+
+---
+
+
+## 프로젝트 구조
+
+> 주 단위로 수정될 부분입니다.
+
+```
+
+---
+
+## 프로젝트 일정
+
+---
+
+## 핵심 아키텍처
+
+---
+
+## 관련 문서
+
+---
+
+_마지막 업데이트: 2025.12.10_
