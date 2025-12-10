@@ -1,4 +1,4 @@
-<img src="https://assets.pinterest.com/ext/embed.html?id=30469734974209189" alt="배너"  width=1280>
+<img src="https://i.pinimg.com/originals/5e/a5/f6/5ea5f682ef3c1acf0d878ce4fac93b88.gif" alt="배너"  width=1280>
 
 # OO 프로젝트(미정)
 
