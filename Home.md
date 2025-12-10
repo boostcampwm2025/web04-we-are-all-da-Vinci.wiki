@@ -36,11 +36,11 @@
 <table>
   <tbody>
     <tr>
-      <td align="center"><b>J023</b></td>
-      <td align="center"><b>J030</b></td>
-      <td align="center"><b>J068</b></td>
-      <td align="center"><b>J256</b></td>
-      <td align="center"><b>J271</b></td>
+      <td align="center"><b>J023 길연형</b></td>
+      <td align="center"><b>J030 김동권</b></td>
+      <td align="center"><b>J068 김준서</b></td>
+      <td align="center"><b>J256 조천산</b></td>
+      <td align="center"><b>J271 최재영</b></td>
     </tr>
     <tr>
       <td align="center">
