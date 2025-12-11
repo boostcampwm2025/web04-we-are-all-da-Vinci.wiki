@@ -52,7 +52,7 @@
       </td>
       <td align="center">
         <a href="https://github.com/kwon204">
-          <img width="120px;" alt="image" src="https://github.com/user-attachments/assets/6c3ca6c6-463e-47ce-bacb-c190fab1f4b4" /><br />
+          <img width="120px;" height="120px;" alt="image" src="https://github.com/user-attachments/assets/6c3ca6c6-463e-47ce-bacb-c190fab1f4b4" /><br />
           <b>DK</b>
         </a>
       </td>
