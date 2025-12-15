@@ -4,8 +4,6 @@
 
 > "우리 모두 다빈치"
 
-<img src="https://i.pinimg.com/736x/48/5d/9d/485d9d3ed3dd91152b1dbad5dc812d1a.jpg" alt="다빈치" width=200>
-
 ## 프로젝트 소개
 
 > [!NOTE]
