@@ -116,7 +116,7 @@
 
 ---
 
-## 핵심 아키텍처
+## 인프라 구조
 
 <img width="1067" height="829" alt="image" src="https://github.com/user-attachments/assets/42992cb6-9820-4696-9f01-6b053008a603" />
 
