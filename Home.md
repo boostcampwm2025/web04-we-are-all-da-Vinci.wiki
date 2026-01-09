@@ -108,7 +108,7 @@
 
 > 주 단위로 수정될 부분입니다.
 
-```
+
 
 ---
 
@@ -120,7 +120,7 @@
 
 <img width="1067" height="829" alt="image" src="https://github.com/user-attachments/assets/42992cb6-9820-4696-9f01-6b053008a603" />
 
-
+---
 ## 관련 문서
 
 ---
