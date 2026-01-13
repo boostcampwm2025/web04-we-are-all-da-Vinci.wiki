@@ -118,7 +118,8 @@
 
 ## 인프라 구조
 
-<img width="1067" height="829" alt="image" src="https://github.com/user-attachments/assets/42992cb6-9820-4696-9f01-6b053008a603" />
+<img width="1129" height="708" alt="image" src="https://github.com/user-attachments/assets/dab282f8-63dd-49d4-b9b8-bdcc687b8e85" />
+
 
 ---
 ## 관련 문서
