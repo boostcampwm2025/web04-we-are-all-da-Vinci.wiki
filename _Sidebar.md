@@ -12,6 +12,7 @@
 1. 백엔드에서 게임 상태 관리하기
 1. 프론트엔드에서 게임 상태 관리하기
 1. 트러블 슈팅 및 성능/UX 개선
+1. 게임 에러, 메트릭 로깅 및 모니터링하기
 
 ## 캠핑처럼 데모 연대기
 * [1주차 데모 자료](https://drive.google.com/file/d/1o_umCskt5zhC8WQZffLDQn3PFdnl8ut8/view?usp=sharing)
