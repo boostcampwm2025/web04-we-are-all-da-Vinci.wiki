@@ -25,7 +25,7 @@
 * [3주차 데모 자료](https://www.miricanvas.com/v2/design2/v/f76e4561-a446-4752-8313-e5af59164c69)
 * [오픈스테이지(1/14) 발표 자료](https://www.miricanvas.com/v2/design2/v/3e670c53-6610-4286-afcc-8782956ddec4)
 * [4주차 데모 자료](https://www.miricanvas.com/v2/design2/v/e2e243d6-0233-4bdc-b45a-4c2c3e5a7302)
-## 캠핑처럼 회의 연대기
+## 캠핑처럼 회의 연대기⚒️
 * [캠핑처럼 회의록📆](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [데일리 스크럼](https://clean-toy-3dc.notion.site/2e02e762b5c480ab94c3de04a8bb9d86?source=copy_link)
 ## 캠핑처럼 회고 연대기🎙️
