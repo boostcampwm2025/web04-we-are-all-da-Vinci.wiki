@@ -108,6 +108,162 @@
 
 > 주 단위로 수정될 부분입니다.
 
+### Client
+```
+client/src/
+├── app/
+│   ├── config/router/
+│   └── ui/appLayout/
+├── entities/
+│   ├── alert/ui/
+│   ├── drawing/ui/
+│   ├── gameResult/
+│   │   ├── model/
+│   │   └── ui/
+│   ├── gameRoom/model/
+│   ├── gameSettings/ui/
+│   ├── gameStart/ui/
+│   ├── player/
+│   │   ├── model/
+│   │   └── ui/playerCard/
+│   ├── ranking/
+│   │   ├── model/
+│   │   └── ui/rankingCard/
+│   ├── roundResult/
+│   │   ├── model/
+│   │   └── ui/
+│   ├── similarity/
+│   │   ├── model/
+│   │   └── ui/progress-bar/
+│   └── timer/
+│       ├── config/
+│       └── ui/
+├── features/
+│   ├── drawingCanvas/
+│   │   ├── config/
+│   │   ├── lib/
+│   │   ├── model/
+│   │   └── ui/
+│   ├── drawingToolbar/ui/
+│   ├── liveRanking/
+│   │   ├── config/
+│   │   ├── model/
+│   │   └── ui/
+│   ├── nickname/ui/
+│   ├── playerList/ui/
+│   ├── replayingCanvas/
+│   │   ├── lib/
+│   │   ├── model/
+│   │   └── ui/
+│   ├── roomCode/ui/
+│   ├── roomSettings/
+│   │   ├── api/
+│   │   └── ui/
+│   ├── similarity/
+│   │   ├── lib/
+│   │   │   ├── color/
+│   │   │   ├── shape/shapeSimilarity/
+│   │   │   ├── stroke/strokeSimilarity/
+│   │   │   └── utils/
+│   │   └── model/
+│   ├── socket/model/
+│   └── waitingRoomActions/ui/
+├── pages/
+│   ├── game/
+│   └── home/
+├── shared/
+│   ├── api/
+│   │   ├── rest/
+│   │   └── socket/
+│   ├── config/
+│   │   ├── canvas/
+│   │   ├── gamePhase/
+│   │   ├── paths/
+│   │   ├── socketEvents/
+│   │   └── titles/
+│   ├── lib/sentry/
+│   ├── model/
+│   └── ui/
+│       ├── base-modal/
+│       ├── button/
+│       ├── doodles/
+│       ├── input/
+│       ├── round/ui/
+│       └── title/
+├── test/
+└── widgets/
+    ├── drawing/ui/
+    ├── gameEnd/ui/
+    ├── main/
+    │   ├── config/
+    │   └── ui/
+    ├── prompt/ui/
+    ├── roundEnd/ui/
+    └── waiting/ui/
+```
+
+### Server
+
+```
+server/src/
+├── app.module.ts
+├── main.ts
+├── common/
+│   ├── constants/
+│   │   └── index.ts
+│   ├── exceptions/
+│   │   ├── websocket-exception.filter.ts
+│   │   └── websocket-exception.ts
+│   └── types/
+│       ├── game-play.types.ts
+│       ├── game-room.types.ts
+│       └── index.ts
+├── game/
+│   ├── dto/
+│   │   ├── create-room.dto.ts
+│   │   ├── room-metadata.dto.ts
+│   │   ├── room-settings.dto.ts
+│   │   ├── room-start.dto.ts
+│   │   └── user-join.dto.ts
+│   ├── game.controller.ts
+│   ├── game.gateway.ts
+│   ├── game.module.ts
+│   └── game.service.ts
+├── play/
+│   ├── dto/
+│   │   ├── room-leaderboard.dto.ts
+│   │   ├── user-drawing.dto.ts
+│   │   └── user-score.dto.ts
+│   ├── play.gateway.ts
+│   ├── play.module.ts
+│   └── play.service.ts
+├── redis/
+│   ├── cache/
+│   │   ├── game-progress-cache.service.ts
+│   │   ├── game-room-cache.service.ts
+│   │   ├── leaderboard-cache.service.ts
+│   │   ├── player-cache.service.ts
+│   │   ├── standings-cache.service.ts
+│   │   ├── timer-cache.service.ts
+│   │   └── waitlist-cache.service.ts
+│   ├── redis.controller.ts
+│   ├── redis.module.ts
+│   └── redis.service.ts
+├── round/
+│   ├── dto/
+│   │   ├── room-game-end.dto.ts
+│   │   ├── room-prompt.dto.ts
+│   │   ├── room-round-end.dto.ts
+│   │   └── room-timer.dto.ts
+│   ├── round.gateway.ts
+│   ├── round.module.ts
+│   └── round.service.ts
+└── timer/
+    ├── timer.gateway.ts
+    ├── timer.module.ts
+    └── timer.service.ts
+```
+
 
 
 ---
@@ -119,7 +275,6 @@
 ## 인프라 구조
 
 <img width="1000" height="639" alt="image" src="https://github.com/user-attachments/assets/468d34b3-b29c-41be-bacf-56423bdf36ba" />
-
 
 
 
