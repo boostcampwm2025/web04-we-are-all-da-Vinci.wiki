@@ -1,5 +1,6 @@
 # 캠핑처럼🏕️
 * 팀소개
+* [협업 피그잼](https://www.figma.com/board/46ajKCYQ0HYPwCGKBNmqed/web04_%ED%98%91%EC%97%85%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=637-3824&t=Kdy5FQpAT0KH7Ox0-1)
 * [갤러리](https://clean-toy-3dc.notion.site/2c52e762b5c48149ac2ded717bac3c49)
 
 ## 프로젝트
