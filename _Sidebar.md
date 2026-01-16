@@ -16,5 +16,5 @@
 ## 데모 공유자료
 
 ## 회의록
-
+[캠핑처럼 회의록](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91%ED%9A%8C%EC%9D%98%EB%A1%9D)
 ## 회고록
