@@ -12,7 +12,7 @@
 저희는 이 순간을 부담 없는 웃음으로 풀 수 있는 방법을 고민했고, 그 답을 ‘게임’에서 찾았습니다
 복잡한 설정 없이 링크 하나로 시작하는, 기억력 기반 그리기 게임 "우리 모두 다빈치"를 소개합니다. 
 
-<img width="1919" height="548" alt="image" src="https://github.com/user-attachments/assets/f51614a8-75d2-416e-9044-e1c535108e83" />
+<img width="1919" height="468" alt="image" src="https://github.com/user-attachments/assets/f51614a8-75d2-416e-9044-e1c535108e83" />
 
 
 ---
