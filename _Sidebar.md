@@ -13,9 +13,11 @@
 1. 프론트엔드에서 게임 상태 관리하기
 1. 트러블 슈팅 및 성능/UX 개선
 
-## 데모 공유자료
-
-## 회의록
+## 캠핑처럼 데모 연대기
+* [2주차 데모 자료](https://www.miricanvas.com/v2/design2/v/02e29c29-569e-4657-afbe-bc9fab325c78)
+* [3주차 데모 자료](https://www.miricanvas.com/v2/design2/v/f76e4561-a446-4752-8313-e5af59164c69)
+* [오픈스테이지(1/14) 발표 자료](https://www.miricanvas.com/v2/design2/v/3e670c53-6610-4286-afcc-8782956ddec4)
+## 캠핑처럼 회의 연대기
 * [캠핑처럼 회의록📆](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91%ED%9A%8C%EC%9D%98%EB%A1%9D)
-## 회고록
+## 캠핑처럼 회고 연대기
 * [캠핑처럼 회고록🔥](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A4%94-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
