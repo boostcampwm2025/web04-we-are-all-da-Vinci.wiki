@@ -29,4 +29,4 @@
 * [캠핑처럼 회의록 📆](https://clean-toy-3dc.notion.site/2ca2e762b5c4804bbef1e318aca1e4ba?source=copy_link)
 * [데일리 스크럼](https://clean-toy-3dc.notion.site/2e02e762b5c480ab94c3de04a8bb9d86?source=copy_link)
 ## 캠핑처럼 회고 연대기🎙️
-* [캠핑처럼 회고록 🔥](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A4%94-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+* [캠핑처럼 회고록 🔥](https://clean-toy-3dc.notion.site/2ca2e762b5c4804bbef1e318aca1e4ba?source=copy_link)
