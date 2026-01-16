@@ -7,8 +7,8 @@
 * [제품 백로그](https://clean-toy-3dc.notion.site/Product-Backlog-2d12e762b5c481939f7de58ebc36332b?pvs=73)
 * [와이어프레임 & 디자인](https://www.figma.com/design/xtjWjxDsGRfLEFU0fCfZc3/web04-boostcamp?node-id=0-1&t=zdBGXzgd5KJbuOb3-1)
 * [API 명세서](https://clean-toy-3dc.notion.site/API-2d72e762b5c480ef93f8e4a5061ab68e?source=copy_link)
-## 캠핑처럼 기술 블로그
 
+## 캠핑처럼 기술 블로그🖥️
 1. 개발 환경 세팅 및 프로젝트 기획
 1. 웹소켓을 이용한 게임 통신
 1. 인프라 및 CI/CD
