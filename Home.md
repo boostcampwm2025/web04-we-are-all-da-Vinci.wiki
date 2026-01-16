@@ -112,156 +112,68 @@
 ```
 client/src/
 ├── app/
-│   ├── config/router/
-│   └── ui/appLayout/
+│   ├── config/
+│   └── ui/
 ├── entities/
-│   ├── alert/ui/
-│   ├── drawing/ui/
+│   ├── alert/
+│   ├── drawing/
 │   ├── gameResult/
-│   │   ├── model/
-│   │   └── ui/
-│   ├── gameRoom/model/
-│   ├── gameSettings/ui/
-│   ├── gameStart/ui/
+│   ├── gameRoom/
+│   ├── gameSettings/
+│   ├── gameStart/
 │   ├── player/
-│   │   ├── model/
-│   │   └── ui/playerCard/
 │   ├── ranking/
-│   │   ├── model/
-│   │   └── ui/rankingCard/
 │   ├── roundResult/
-│   │   ├── model/
-│   │   └── ui/
 │   ├── similarity/
-│   │   ├── model/
-│   │   └── ui/progress-bar/
 │   └── timer/
-│       ├── config/
-│       └── ui/
 ├── features/
 │   ├── drawingCanvas/
-│   │   ├── config/
-│   │   ├── lib/
-│   │   ├── model/
-│   │   └── ui/
-│   ├── drawingToolbar/ui/
+│   ├── drawingToolbar/
 │   ├── liveRanking/
-│   │   ├── config/
-│   │   ├── model/
-│   │   └── ui/
-│   ├── nickname/ui/
-│   ├── playerList/ui/
+│   ├── nickname/
+│   ├── playerList/
 │   ├── replayingCanvas/
-│   │   ├── lib/
-│   │   ├── model/
-│   │   └── ui/
-│   ├── roomCode/ui/
+│   ├── roomCode/
 │   ├── roomSettings/
-│   │   ├── api/
-│   │   └── ui/
 │   ├── similarity/
-│   │   ├── lib/
-│   │   │   ├── color/
-│   │   │   ├── shape/shapeSimilarity/
-│   │   │   ├── stroke/strokeSimilarity/
-│   │   │   └── utils/
-│   │   └── model/
-│   ├── socket/model/
-│   └── waitingRoomActions/ui/
+│   ├── socket/
+│   └── waitingRoomActions/
 ├── pages/
 │   ├── game/
 │   └── home/
 ├── shared/
 │   ├── api/
-│   │   ├── rest/
-│   │   └── socket/
 │   ├── config/
-│   │   ├── canvas/
-│   │   ├── gamePhase/
-│   │   ├── paths/
-│   │   ├── socketEvents/
-│   │   └── titles/
-│   ├── lib/sentry/
+│   ├── lib/
 │   ├── model/
 │   └── ui/
-│       ├── base-modal/
-│       ├── button/
-│       ├── doodles/
-│       ├── input/
-│       ├── round/ui/
-│       └── title/
 ├── test/
 └── widgets/
-    ├── drawing/ui/
-    ├── gameEnd/ui/
+    ├── drawing/
+    ├── gameEnd/
     ├── main/
-    │   ├── config/
-    │   └── ui/
-    ├── prompt/ui/
-    ├── roundEnd/ui/
-    └── waiting/ui/
+    ├── prompt/
+    ├── roundEnd/
+    └── waiting/
 ```
 
 ### Server
 
 ```
 server/src/
-├── app.module.ts
-├── main.ts
 ├── common/
 │   ├── constants/
-│   │   └── index.ts
 │   ├── exceptions/
-│   │   ├── websocket-exception.filter.ts
-│   │   └── websocket-exception.ts
 │   └── types/
-│       ├── game-play.types.ts
-│       ├── game-room.types.ts
-│       └── index.ts
 ├── game/
-│   ├── dto/
-│   │   ├── create-room.dto.ts
-│   │   ├── room-metadata.dto.ts
-│   │   ├── room-settings.dto.ts
-│   │   ├── room-start.dto.ts
-│   │   └── user-join.dto.ts
-│   ├── game.controller.ts
-│   ├── game.gateway.ts
-│   ├── game.module.ts
-│   └── game.service.ts
+│   └── dto/
 ├── play/
-│   ├── dto/
-│   │   ├── room-leaderboard.dto.ts
-│   │   ├── user-drawing.dto.ts
-│   │   └── user-score.dto.ts
-│   ├── play.gateway.ts
-│   ├── play.module.ts
-│   └── play.service.ts
+│   └── dto/
 ├── redis/
-│   ├── cache/
-│   │   ├── game-progress-cache.service.ts
-│   │   ├── game-room-cache.service.ts
-│   │   ├── leaderboard-cache.service.ts
-│   │   ├── player-cache.service.ts
-│   │   ├── standings-cache.service.ts
-│   │   ├── timer-cache.service.ts
-│   │   └── waitlist-cache.service.ts
-│   ├── redis.controller.ts
-│   ├── redis.module.ts
-│   └── redis.service.ts
+│   └── cache/
 ├── round/
-│   ├── dto/
-│   │   ├── room-game-end.dto.ts
-│   │   ├── room-prompt.dto.ts
-│   │   ├── room-round-end.dto.ts
-│   │   └── room-timer.dto.ts
-│   ├── round.gateway.ts
-│   ├── round.module.ts
-│   └── round.service.ts
+│   └── dto/
 └── timer/
-    ├── timer.gateway.ts
-    ├── timer.module.ts
-    └── timer.service.ts
 ```
 
 
