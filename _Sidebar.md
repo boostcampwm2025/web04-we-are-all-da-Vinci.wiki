@@ -1,7 +1,9 @@
 # 캠핑처럼🏕️
+* 팀소개
+* [갤러리](https://clean-toy-3dc.notion.site/2c52e762b5c48149ac2ded717bac3c49)
 
 ## 프로젝트
-
+[제품 백로그](https://clean-toy-3dc.notion.site/Product-Backlog-2d12e762b5c481939f7de58ebc36332b?pvs=73)
 ## 캠핑처럼 기술 블로그
 
 1. 개발 환경 세팅 및 프로젝트 기획
