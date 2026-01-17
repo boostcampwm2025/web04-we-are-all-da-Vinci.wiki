@@ -3,7 +3,7 @@
 * [협업 피그잼](https://www.figma.com/board/46ajKCYQ0HYPwCGKBNmqed/web04_%ED%98%91%EC%97%85%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=637-3824&t=Kdy5FQpAT0KH7Ox0-1)
 * [그라운드 룰](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%BA%A0%ED%95%91%EC%B2%98%EB%9F%BC-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 * [주간일정](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%97%93%EF%B8%8F-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95)
-* [시니어피드백 정리]()
+* [시니어 리뷰어 피드백 정리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%A0%95%EB%A6%AC)
 * [갤러리](https://clean-toy-3dc.notion.site/2c52e762b5c48149ac2ded717bac3c49)
 
 ## 프로젝트 💻
