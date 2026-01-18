@@ -12,17 +12,17 @@
 * [API 명세서](https://clean-toy-3dc.notion.site/API-2d72e762b5c480ef93f8e4a5061ab68e?source=copy_link)
 
 ## 캠핑처럼 기술 블로그 🖥️
-1. 개발 환경 세팅 및 프로젝트 기획
-1. 인프라 및 CI/CD
-1. 웹소켓을 이용한 게임 통신 feat socket.io
-1. 라이브러리 없이 Canvas를 이용한 그림 그리기
-1. 유사도 측정 알고리즘 연대기
-1. 백엔드에서 게임 상태 관리하기
-1. 프론트엔드에서 게임 상태 관리하기
-[Zustand 깊이 이해하기: 내부 원리와 Flux 패턴](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EA%B9%8A%EC%9D%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0:-%EB%82%B4%EB%B6%80-%EC%9B%90%EB%A6%AC%EC%99%80-Flux-%ED%8C%A8%ED%84%B4)
-1. 트러블 슈팅 및 성능, UI/UX 개선
-1. 게임 에러, 메트릭 로깅 및 모니터링하기
-1. AI 활용 기록
+* **1. 개발 환경 세팅 및 프로젝트 기획**
+* **2. 인프라 및 CI/CD**
+* **3. 웹소켓을 이용한 게임 통신 feat socket.io**
+* **4. 라이브러리 없이 Canvas를 이용한 그림 그리기**
+* **5. 유사도 측정 알고리즘 연대기**
+* **6. 백엔드에서 게임 상태 관리하기**
+* **7. 프론트엔드에서 게임 상태 관리하기**
+  - [Zustand 깊이 이해하기: 내부 원리와 Flux 패턴](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EA%B9%8A%EC%9D%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0:-%EB%82%B4%EB%B6%80-%EC%9B%90%EB%A6%AC%EC%99%80-Flux-%ED%8C%A8%ED%84%B4)
+* **8. 트러블 슈팅 및 성능, UI/UX 개선**
+* **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
+* **10. AI 활용 기록**
 
 ## 캠핑처럼 데모 연대기 📣
 * [1주차 데모 자료](https://drive.google.com/file/d/1o_umCskt5zhC8WQZffLDQn3PFdnl8ut8/view?usp=sharing)
