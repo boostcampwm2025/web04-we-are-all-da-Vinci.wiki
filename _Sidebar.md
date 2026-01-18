@@ -15,7 +15,7 @@
 * **1. 개발 환경 세팅 및 프로젝트 기획**
 * **2. 인프라 및 CI/CD**
 * **3. 웹소켓을 이용한 게임 통신 feat socket.io**
-  * [text](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0:-HTTP%EB%B6%80%ED%84%B0-WebSocket%EA%B9%8C%EC%A7%80)
+  * [소켓 통신: HTTP부터 WebSocket까지](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0:-HTTP%EB%B6%80%ED%84%B0-WebSocket%EA%B9%8C%EC%A7%80)
 * **4. 라이브러리 없이 Canvas를 이용한 그림 그리기**
   * [HTML5 canvas란?](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/HTML5-canvas%EB%9E%80%3F)
 * **5. 유사도 측정 알고리즘 연대기**
