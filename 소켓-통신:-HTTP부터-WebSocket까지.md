@@ -305,8 +305,6 @@ socket.join("room-123");
 io.to("room-123").emit("message", "Hello, room!");
 ```
 
-이 기능은 채팅방, 게임 로비 등 그룹 단위 통신에 필수적입니다.
-
 ---
 
 ## 4. 연결 과정 상세 분석
