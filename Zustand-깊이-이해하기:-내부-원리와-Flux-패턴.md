@@ -1,5 +1,5 @@
 
->💡 <strong>이 글에서 다루는 내용</strong>
+><strong>이 글에서 다루는 내용</strong>
 ><ul>
 ><li>상태 관리가 왜 필요한지</li>
 ><li>Flux 패턴의 탄생 배경과 핵심 개념</li>
