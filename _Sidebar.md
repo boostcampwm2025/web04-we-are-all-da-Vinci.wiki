@@ -27,6 +27,7 @@
   * [Zustand 테스트와 확장성](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%ED%99%95%EC%9E%A5%EC%84%B1)
 * **8. 트러블 슈팅 및 성능, UI/UX 개선**
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
+  * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
 * **10. AI 활용 기록**
 
 ## 캠핑처럼 데모 연대기 📣
