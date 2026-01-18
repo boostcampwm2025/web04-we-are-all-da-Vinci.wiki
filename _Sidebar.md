@@ -16,6 +16,7 @@
 * **2. 인프라 및 CI/CD**
 * **3. 웹소켓을 이용한 게임 통신 feat socket.io**
 * **4. 라이브러리 없이 Canvas를 이용한 그림 그리기**
+  * [text](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/HTML5-canvas%EB%9E%80%3F)
 * **5. 유사도 측정 알고리즘 연대기**
 * **6. 백엔드에서 게임 상태 관리하기**
 * **7. 프론트엔드에서 게임 상태 관리하기**
