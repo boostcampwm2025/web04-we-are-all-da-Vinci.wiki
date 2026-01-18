@@ -18,6 +18,7 @@
 * **4. 라이브러리 없이 Canvas를 이용한 그림 그리기**
   * [HTML5 canvas란?](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/HTML5-canvas%EB%9E%80%3F)
 * **5. 유사도 측정 알고리즘 연대기**
+  * [text](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%96%BC%EF%B8%8F-%EA%B7%B8%EB%A6%BC-%EC%9C%A0%EC%82%AC%EB%8F%84-%EA%B3%84%EC%82%B0)
 * **6. 백엔드에서 게임 상태 관리하기**
 * **7. 프론트엔드에서 게임 상태 관리하기**
   * [Zustand 깊이 이해하기: 내부 원리와 Flux 패턴](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EA%B9%8A%EC%9D%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0:-%EB%82%B4%EB%B6%80-%EC%9B%90%EB%A6%AC%EC%99%80-Flux-%ED%8C%A8%ED%84%B4)
