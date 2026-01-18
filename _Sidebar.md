@@ -20,6 +20,7 @@
 * **6. 백엔드에서 게임 상태 관리하기**
 * **7. 프론트엔드에서 게임 상태 관리하기**
   * [Zustand 깊이 이해하기: 내부 원리와 Flux 패턴](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EA%B9%8A%EC%9D%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0:-%EB%82%B4%EB%B6%80-%EC%9B%90%EB%A6%AC%EC%99%80-Flux-%ED%8C%A8%ED%84%B4)
+  * [우리 모두 다빈치(실시간 멀티플레이어 게임)에서 Zustand 활용하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98(%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%A9%80%ED%8B%B0%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B2%8C%EC%9E%84)%EC%97%90%EC%84%9C-Zustand-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 * **8. 트러블 슈팅 및 성능, UI/UX 개선**
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
 * **10. AI 활용 기록**
