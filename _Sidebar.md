@@ -15,6 +15,7 @@
 ## 캠핑처럼 기술 블로그 🖥️
 * **1. 개발 환경 세팅 및 프로젝트 기획**
 * **2. 인프라 및 CI/CD**
+  * [NCP Cloud DB for Cache로 Redis 도입하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/NCP-Cloud-DB-for-Cache%EB%A1%9C-Redis-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0)
 * **3. 웹소켓을 이용한 게임 통신 feat socket.io**
   * [소켓 통신: HTTP부터 WebSocket까지](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0:-HTTP%EB%B6%80%ED%84%B0-WebSocket%EA%B9%8C%EC%A7%80)
   * [우리 모두 다빈치의 Socket.IO 아키텍처](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98%EC%9D%98-Socket.IO-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
@@ -30,6 +31,8 @@
   * [Zustand 성능 최적화하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EB%A6%AC%EB%A0%8C%EB%8D%94%EB%A7%81%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83)
   * [Zustand 테스트와 확장성](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%ED%99%95%EC%9E%A5%EC%84%B1)
 * **8. 트러블 슈팅 및 성능, UI/UX 개선**
+  * [GameRoom과 Socket.IO Room](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/GameRoom%EA%B3%BC-Socket.IO-Room)
+  * [Alert→Toast 알림 구조 개선](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Alert%E2%86%92Toast-%EC%95%8C%EB%A6%BC-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
 * **10. 게임 이벤트 로깅 및 모니터링하기**
