@@ -31,6 +31,8 @@
 * **8. 트러블 슈팅 및 성능, UI/UX 개선**
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
+* **10. 게임 이벤트 로깅 및 모니터링하기**
+  * [MixPanel](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A6%8B-MixPanel)
 * **10. AI 활용 기록**
 
 ## 캠핑처럼 데모 연대기 📣
