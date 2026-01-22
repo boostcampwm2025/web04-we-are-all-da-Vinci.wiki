@@ -23,6 +23,7 @@
 * **5. 유사도 측정 알고리즘 연대기**
   * [그림 유사도 계산](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%96%BC%EF%B8%8F-%EA%B7%B8%EB%A6%BC-%EC%9C%A0%EC%82%AC%EB%8F%84-%EA%B3%84%EC%82%B0)
 * **6. 백엔드에서 게임 상태 관리하기**
+  * [서버에서 게임 타이머 관리하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%E2%8F%B1%EF%B8%8F-%EA%B2%8C%EC%9E%84-%ED%83%80%EC%9D%B4%EB%A8%B8-%EA%B4%80%EB%A6%AC)
 * **7. 프론트엔드에서 게임 상태 관리하기**
   * [Zustand 이해하기: 내부 원리와 Flux 패턴](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EA%B9%8A%EC%9D%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0:-%EB%82%B4%EB%B6%80-%EC%9B%90%EB%A6%AC%EC%99%80-Flux-%ED%8C%A8%ED%84%B4)
   * [우리 모두 다빈치에서 Zustand 활용하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98(%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%A9%80%ED%8B%B0%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B2%8C%EC%9E%84)%EC%97%90%EC%84%9C-Zustand-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
