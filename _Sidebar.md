@@ -19,8 +19,9 @@
 * **3. 웹소켓을 이용한 게임 통신 feat socket.io**
   * [소켓 통신: HTTP부터 WebSocket까지](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0:-HTTP%EB%B6%80%ED%84%B0-WebSocket%EA%B9%8C%EC%A7%80)
   * [우리 모두 다빈치의 Socket.IO 아키텍처](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98%EC%9D%98-Socket.IO-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-* **4. 라이브러리 없이 Canvas를 이용한 그림 그리기**
+* **4. 라이브러리 없이 canvas로 구현한 그림 그리기**
   * [HTML5 canvas란?](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/HTML5-canvas%EB%9E%80%3F)
+  * [canvas의 렌더링 원리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/canvas%EC%9D%98-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9B%90%EB%A6%AC)
 * **5. 유사도 측정 알고리즘 연대기**
   * [그림 유사도 계산](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%96%BC%EF%B8%8F-%EA%B7%B8%EB%A6%BC-%EC%9C%A0%EC%82%AC%EB%8F%84-%EA%B3%84%EC%82%B0)
 * **6. 백엔드에서 게임 상태 관리하기**
