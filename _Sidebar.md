@@ -41,7 +41,8 @@
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
 * **10. 게임 이벤트 로깅 및 모니터링하기**
   * [MixPanel](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A6%8B-MixPanel)
-* **11. AI 활용 기록**
+* **11. 게임 UI 테스트 및 확인하기**
+* **12. AI 활용 기록**
 
 ## 캠핑처럼 데모 연대기 📣
 * [1주차 데모 자료](https://drive.google.com/file/d/1o_umCskt5zhC8WQZffLDQn3PFdnl8ut8/view?usp=sharing)
