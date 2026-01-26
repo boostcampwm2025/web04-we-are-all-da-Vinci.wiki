@@ -21,7 +21,10 @@
   * [우리 모두 다빈치의 Socket.IO 아키텍처](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98%EC%9D%98-Socket.IO-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 * **4. 라이브러리 없이 canvas로 구현한 그림 그리기**
   * [HTML5 canvas란?](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/HTML5-canvas%EB%9E%80%3F)
-  * [canvas의 렌더링 원리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/canvas%EC%9D%98-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9B%90%EB%A6%AC)
+  * [canvas의 렌더링](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/canvas%EC%9D%98-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9B%90%EB%A6%AC)
+  * [canvas위에서 그림 리플레이 구현하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Canvas-%EC%9C%84%EC%97%90%EC%84%9C-%EA%B7%B8%EB%A6%BC-%EB%A6%AC%ED%94%8C%EB%A0%88%EC%9D%B4-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)
+
+
 * **5. 유사도 측정 알고리즘 연대기**
   * [그림 유사도 계산](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%96%BC%EF%B8%8F-%EA%B7%B8%EB%A6%BC-%EC%9C%A0%EC%82%AC%EB%8F%84-%EA%B3%84%EC%82%B0)
 * **6. 백엔드에서 게임 상태 관리하기**
