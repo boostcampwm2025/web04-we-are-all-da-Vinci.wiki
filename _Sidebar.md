@@ -10,7 +10,7 @@
 * [제품 백로그](https://clean-toy-3dc.notion.site/Product-Backlog-2d12e762b5c481939f7de58ebc36332b?pvs=73)
 * [와이어프레임 & 디자인](https://www.figma.com/design/xtjWjxDsGRfLEFU0fCfZc3/web04-boostcamp?node-id=0-1&t=zdBGXzgd5KJbuOb3-1)
 * [API 명세서](https://clean-toy-3dc.notion.site/API-2d72e762b5c480ef93f8e4a5061ab68e?source=copy_link)
-* [레디스 데이터 스키마](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EB%A0%88%EB%94%94%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8A%A4%ED%82%A4%EB%A7%88)
+* [Redis 데이터 스키마](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EB%A0%88%EB%94%94%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8A%A4%ED%82%A4%EB%A7%88)
 
 ## 캠핑처럼 기술 블로그 🖥️
 * **1. 개발 환경 세팅 및 프로젝트 기획**
@@ -39,6 +39,8 @@
   * [Zustand 테스트와 확장성](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%ED%99%95%EC%9E%A5%EC%84%B1)
 * **8. 트러블 슈팅 및 성능, UI/UX 개선**
   * [GameRoom과 Socket.IO Room](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/GameRoom%EA%B3%BC-Socket.IO-Room)
+  * [Redis 동시성 문제 1: 자료구조에 따른 데이터 누락 처리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Redis-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-1:-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%88%84%EB%9D%BD-%EC%B2%98%EB%A6%AC)
+  * [Redis 동시성 문제 2: Lua Script를 이용한 원자적 입장 처리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Redis-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-2:-Lua-Script%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9B%90%EC%9E%90%EC%A0%81-%EC%9E%85%EC%9E%A5-%EC%B2%98%EB%A6%AC)
   * [Alert→Toast 알림 구조 개선](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Alert%E2%86%92Toast-%EC%95%8C%EB%A6%BC-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
