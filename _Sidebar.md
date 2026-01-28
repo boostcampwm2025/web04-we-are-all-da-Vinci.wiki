@@ -15,6 +15,9 @@
 ## 캠핑처럼 기술 블로그 🖥️
 * **1. 개발 환경 세팅 및 프로젝트 기획**
 * **2. 인프라 및 CI/CD**
+  * [프로젝트에 도커 활용하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EB%8F%84%EC%BB%A4-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
+  * [Self‐hosted runner로 Github Action 돌리기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Self%E2%80%90hosted-runner%EB%A1%9C-Github-Action-%EB%8F%8C%EB%A6%AC%EA%B8%B0)
+  * [Nginx 리버스 프록시 구성](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Nginx-%EB%A6%AC%EB%B2%84%EC%8A%A4-%ED%94%84%EB%A1%9D%EC%8B%9C-%EA%B5%AC%EC%84%B1)
   * [NCP Cloud DB for Cache로 Redis 도입하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/NCP-Cloud-DB-for-Cache%EB%A1%9C-Redis-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0)
 * **3. 웹소켓을 이용한 게임 통신 feat socket.io**
   * [소켓 통신: HTTP부터 WebSocket까지](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0:-HTTP%EB%B6%80%ED%84%B0-WebSocket%EA%B9%8C%EC%A7%80)
