@@ -38,9 +38,9 @@
   * [Zustand 성능 최적화하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EB%A6%AC%EB%A0%8C%EB%8D%94%EB%A7%81%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83)
   * [Zustand 테스트와 확장성](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%ED%99%95%EC%9E%A5%EC%84%B1)
 * **8. 트러블 슈팅 및 성능, UI/UX 개선**
-  * [GameRoom과 Socket.IO Room](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/GameRoom%EA%B3%BC-Socket.IO-Room)
   * [Redis 동시성 문제 1: 자료구조에 따른 데이터 누락 처리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Redis-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-1:-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%88%84%EB%9D%BD-%EC%B2%98%EB%A6%AC)
   * [Redis 동시성 문제 2: Lua Script를 이용한 원자적 입장 처리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Redis-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-2:-Lua-Script%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9B%90%EC%9E%90%EC%A0%81-%EC%9E%85%EC%9E%A5-%EC%B2%98%EB%A6%AC)
+  * [GameRoom과 Socket.IO Room](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/GameRoom%EA%B3%BC-Socket.IO-Room)
   * [Alert→Toast 알림 구조 개선](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Alert%E2%86%92Toast-%EC%95%8C%EB%A6%BC-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
