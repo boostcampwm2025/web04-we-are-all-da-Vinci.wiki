@@ -51,6 +51,7 @@
 
 * **11. 게임 UI 테스트 및 확인하기**
 * **12. AI 활용 기록**
+* **13. 부하 테스트**
 
 ## 캠핑처럼 데모 연대기 📣
 * [1주차 데모 자료](https://drive.google.com/file/d/1o_umCskt5zhC8WQZffLDQn3PFdnl8ut8/view?usp=sharing)
