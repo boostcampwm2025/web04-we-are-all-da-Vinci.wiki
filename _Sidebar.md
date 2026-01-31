@@ -44,9 +44,10 @@
   * [Alert→Toast 알림 구조 개선](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Alert%E2%86%92Toast-%EC%95%8C%EB%A6%BC-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
+  * [서버 모니터링 해보기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%95%B4%EB%B3%B4%EA%B8%B0)
 * **10. 게임 이벤트 로깅 및 모니터링하기**
   * [MixPanel](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A6%8B-MixPanel)
-  * [서버 모니터링 해보기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%95%B4%EB%B3%B4%EA%B8%B0)
+
 * **11. 게임 UI 테스트 및 확인하기**
 * **12. AI 활용 기록**
 
