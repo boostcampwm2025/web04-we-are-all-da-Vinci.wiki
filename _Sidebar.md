@@ -52,6 +52,7 @@
 * **11. 게임 UI 테스트 및 확인하기**
 * **12. AI 활용 기록**
 * **13. 부하 테스트**
+  * [서버 부하 테스트](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Artillery-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## 캠핑처럼 데모 연대기 📣
 * [1주차 데모 자료](https://drive.google.com/file/d/1o_umCskt5zhC8WQZffLDQn3PFdnl8ut8/view?usp=sharing)
