@@ -132,7 +132,7 @@ Node.js 프로세스가 단일 CPU 코어만 사용한 상태에서 CPU 사용�
 ## 참고 문서
 
 - https://www.artillery.io/docs/reference/test-script
-- [[https://newcodes.tistory.com/entry/Nodejs-Socketio-게임-서버-부하테스트-경험기와-TIP-feat-Artillery](https://newcodes.tistory.com/entry/Nodejs-Socketio-%EA%B2%8C%EC%9E%84-%EC%84%9C%EB%B2%84-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%BD%ED%97%98%EA%B8%B0%EC%99%80-TIP-feat-Artillery)](https://newcodes.tistory.com/entry/Nodejs-Socketio-%EA%B2%8C%EC%9E%84-%EC%84%9C%EB%B2%84-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%BD%ED%97%98%EA%B8%B0%EC%99%80-TIP-feat-Artillery)
+- [https://newcodes.tistory.com/entry/Nodejs-Socketio-게임-서버-부하테스트-경험기와-TIP-feat-Artillery](https://newcodes.tistory.com/entry/Nodejs-Socketio-%EA%B2%8C%EC%9E%84-%EC%84%9C%EB%B2%84-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%BD%ED%97%98%EA%B8%B0%EC%99%80-TIP-feat-Artillery)
 
 ---
 
