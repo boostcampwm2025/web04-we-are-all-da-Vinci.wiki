@@ -34,8 +34,8 @@
   * [서버에서 게임 타이머 관리하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%E2%8F%B1%EF%B8%8F-%EA%B2%8C%EC%9E%84-%ED%83%80%EC%9D%B4%EB%A8%B8-%EA%B4%80%EB%A6%AC)
 * **7. 프론트엔드에서 게임 상태 관리하기**
   * [Zustand 이해하기: 내부 원리와 Flux 패턴](http://localhost:5173/game/684ebf32)
-  * [우리 모두 다빈치에서 Zustand 활용하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98(%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%A9%80%ED%8B%B0%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B2%8C%EC%9E%84)%EC%97%90%EC%84%9C-Zustand-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
-  * [Zustand 성능 최적화하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EB%A6%AC%EB%A0%8C%EB%8D%94%EB%A7%81%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83)
+  * [우리 모두 다빈치에서 Zustand 활용하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98%EC%97%90%EC%84%9C-Zustand-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
+  * [Zustand 성능 최적화하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0)
   * [Zustand 테스트와 확장성](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Zustand-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%ED%99%95%EC%9E%A5%EC%84%B1)
 * **8. 트러블 슈팅 및 성능, UI/UX 개선**
   * [Redis 동시성 문제 1: 자료구조에 따른 데이터 누락 처리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Redis-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-1:-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%88%84%EB%9D%BD-%EC%B2%98%EB%A6%AC)
