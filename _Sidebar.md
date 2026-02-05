@@ -49,6 +49,7 @@
   * [MixPanel](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A6%8B-MixPanel)
 
 * **11. Vite 빌드 최적화**
+  * [Vite 청크 분리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Vite-%EB%B9%8C%EB%93%9C-%EC%B5%9C%EC%A0%81%ED%99%94)
 * **12. AI 활용 기록**
 * **13. 부하 테스트**
   * [서버 부하 테스트](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Artillery-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
