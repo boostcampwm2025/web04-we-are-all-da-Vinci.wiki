@@ -213,4 +213,3 @@ dist/assets/vendor-analytics-CW5j-N45.js     590.55 kB │ gzip: 184.87 kB │ m
 
 1. **Vendor 청크 분할** - React, Analytics, [Socket.io](http://socket.io/) 분리
 2. **페이지 레벨 Code Splitting** - Game 페이지 lazy loading
-3. **Phase 레벨 Code Splitting** - Drawing, Prompt, RoundReplay, RoundStanding, GameEnd lazy loading
