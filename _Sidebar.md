@@ -48,7 +48,7 @@
 * **10. 게임 이벤트 로깅 및 모니터링하기**
   * [MixPanel](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A6%8B-MixPanel)
 
-* **11. 게임 UI 테스트 및 확인하기**
+* **11. Vite 빌드 최적화**
 * **12. AI 활용 기록**
 * **13. 부하 테스트**
   * [서버 부하 테스트](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Artillery-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
