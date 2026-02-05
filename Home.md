@@ -137,7 +137,7 @@ server/src/
 
 ## 인프라 구조
 
-<img width="1000" height="639" alt="image" src="https://github.com/user-attachments/assets/468d34b3-b29c-41be-bacf-56423bdf36ba" />
+<img width="1052" height="660" alt="image" src="https://github.com/user-attachments/assets/f96dea0c-9867-4063-9326-8b91c4f42287" />
 
 ---
 
@@ -190,12 +190,3 @@ server/src/
     </tr>
   </tbody>
 </table>
-
-
----
-## 관련 문서
-
-- [배포 링크](https://wlldv.art/)
-- [팀 노션](https://clean-toy-3dc.notion.site/Web04_-_we-are-all-da-Vinci-2c32e762b5c48092a073c8f6f11b169c?source=copy_link)
-- [제품 백로그](https://clean-toy-3dc.notion.site/Product-Backlog-2d12e762b5c481939f7de58ebc36332b?pvs=73)
-- [피그마](https://www.figma.com/design/xtjWjxDsGRfLEFU0fCfZc3/web04-boostcamp?node-id=0-1&t=zdBGXzgd5KJbuOb3-1)
