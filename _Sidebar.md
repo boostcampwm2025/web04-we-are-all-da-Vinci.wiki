@@ -42,6 +42,8 @@
   * [Redis 동시성 문제 2: Lua Script를 이용한 원자적 입장 처리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Redis-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-2:-Lua-Script%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9B%90%EC%9E%90%EC%A0%81-%EC%9E%85%EC%9E%A5-%EC%B2%98%EB%A6%AC)
   * [GameRoom과 Socket.IO Room](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/GameRoom%EA%B3%BC-Socket.IO-Room)
   * [Alert→Toast 알림 구조 개선](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Alert%E2%86%92Toast-%EC%95%8C%EB%A6%BC-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
+  * [라운드 스탠딩 단계의 유령 유저 문제](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%8A%A4%ED%83%A0%EB%94%A9-%ED%8E%98%EC%9D%B4%EC%A6%88%EC%9D%98-%EC%9C%A0%EB%A0%B9-%EC%9C%A0%EC%A0%80-%EB%AC%B8%EC%A0%9C)
+
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
   * [서버 모니터링 해보기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%95%B4%EB%B3%B4%EA%B8%B0)
