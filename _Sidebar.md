@@ -52,7 +52,11 @@
 
 * **11. Vite 빌드 최적화**
   * [Vite 청크 분리](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Vite-%EB%B9%8C%EB%93%9C-%EC%B5%9C%EC%A0%81%ED%99%94)
-* **12. AI 활용 기록**
+* **12. 라이브러리없이 애니메이션 구현하기**
+  * [숫자가 올라가는 애니메이션 만들기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%88%AB%EC%9E%90%EA%B0%80-%EC%98%AC%EB%9D%BC%EA%B0%80%EB%8A%94-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EB%A7%8C%EB%93%A4%EA%B8%B0-%E2%80%90-useCountUp)
+  * [FLIP 애니메이션으로 부드러운 순위 변경 만들기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/FLIP-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%EC%9C%BC%EB%A1%9C-%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4-%EC%88%9C%EC%9C%84-%EB%B3%80%EA%B2%BD-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+
+
 * **13. 부하 테스트**
   * [서버 부하 테스트](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Artillery-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
