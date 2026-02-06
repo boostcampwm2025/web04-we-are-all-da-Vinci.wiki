@@ -137,7 +137,7 @@ server/src/
 
 ## 인프라 구조
 
-<img width="1052" height="660" alt="image" src="https://github.com/user-attachments/assets/f96dea0c-9867-4063-9326-8b91c4f42287" />
+<img width="1052" alt="image" src="https://github.com/user-attachments/assets/f96dea0c-9867-4063-9326-8b91c4f42287" />
 
 ---
 
