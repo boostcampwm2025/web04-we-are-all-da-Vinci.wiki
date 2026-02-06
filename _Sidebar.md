@@ -56,8 +56,25 @@
   * [숫자가 올라가는 애니메이션 만들기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%88%AB%EC%9E%90%EA%B0%80-%EC%98%AC%EB%9D%BC%EA%B0%80%EB%8A%94-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EB%A7%8C%EB%93%A4%EA%B8%B0-%E2%80%90-useCountUp)
   * [FLIP 애니메이션으로 부드러운 순위 변경 만들기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/FLIP-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%EC%9C%BC%EB%A1%9C-%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4-%EC%88%9C%EC%9C%84-%EB%B3%80%EA%B2%BD-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
+* **12. 게임 UI 검증과 테스트 여정**
+  * [게임 실행 없이 UI 개발하고 리뷰하기 ‐ Storybook](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EA%B2%8C%EC%9E%84-%EC%8B%A4%ED%96%89-%EC%97%86%EC%9D%B4-UI-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B3%A0-%EB%A6%AC%EB%B7%B0%ED%95%98%EA%B8%B0-%E2%80%90-Storybook-%EB%8F%84%EC%9E%85%EA%B8%B0)
+   * [게임 테스트 전략 찾기: MSW → E2E 여정](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EA%B2%8C%EC%9E%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5-%EC%B0%BE%EA%B8%B0:-MSW-%E2%86%92-E2E-%EC%97%AC%EC%A0%95)
 
-* **13. 부하 테스트**
+* **13. 서비스 테스트 진행과정**
+  * [MixPanel](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%A6%8B-MixPanel)
+
+* **14. 부하 테스트**
+  * [서버 부하 테스트](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Artillery-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+
+
+* **15. SEO**
+  * [검색엔진에 "우리 모두 다빈치"등록하기 with SEO 최적화](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EA%B2%80%EC%83%89%EC%97%94%EC%A7%84%EC%97%90-%22%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98%22%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0-with-SEO-%EC%B5%9C%EC%A0%81%ED%99%94)
+
+[새로고침에 대응하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EA%B8%B0)
+[아이디 비밀번호 없이 유저 식별하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%97%86%EC%9D%B4-%EC%9C%A0%EC%A0%80-%EC%8B%9D%EB%B3%84%ED%95%98%EA%B8%B0)
+
+
+* **15. 부하 테스트**
   * [서버 부하 테스트](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Artillery-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## 캠핑처럼 데모 연대기 📣
