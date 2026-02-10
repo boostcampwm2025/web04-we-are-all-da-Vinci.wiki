@@ -43,6 +43,8 @@
   * [GameRoom과 Socket.IO Room](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/GameRoom%EA%B3%BC-Socket.IO-Room)
   * [Alert→Toast 알림 구조 개선](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Alert%E2%86%92Toast-%EC%95%8C%EB%A6%BC-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
   * [라운드 스탠딩 단계의 유령 유저 문제](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%8A%A4%ED%83%A0%EB%94%A9-%ED%8E%98%EC%9D%B4%EC%A6%88%EC%9D%98-%EC%9C%A0%EB%A0%B9-%EC%9C%A0%EC%A0%80-%EB%AC%B8%EC%A0%9C)
+  * [새로고침에 대응하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EA%B8%B0)
+  * [아이디 비밀번호 없이 유저 식별하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%97%86%EC%9D%B4-%EC%9C%A0%EC%A0%80-%EC%8B%9D%EB%B3%84%ED%95%98%EA%B8%B0)
 
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
@@ -70,8 +72,7 @@
 * **15. SEO**
   * [검색엔진에 "우리 모두 다빈치"등록하기 with SEO 최적화](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EA%B2%80%EC%83%89%EC%97%94%EC%A7%84%EC%97%90-%22%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98%22%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0-with-SEO-%EC%B5%9C%EC%A0%81%ED%99%94)
 
-[새로고침에 대응하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EA%B8%B0)
-[아이디 비밀번호 없이 유저 식별하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%97%86%EC%9D%B4-%EC%9C%A0%EC%A0%80-%EC%8B%9D%EB%B3%84%ED%95%98%EA%B8%B0)
+
 
 
 * **15. 부하 테스트**
@@ -85,6 +86,7 @@
 * [4주차 데모 자료](https://www.miricanvas.com/v2/design2/v/e2e243d6-0233-4bdc-b45a-4c2c3e5a7302)
 * [5주차 데모 자료](https://www.miricanvas.com/v2/design2/v/a14547f4-e3b2-45e8-afc3-9aee350bf501)
 * [6주차 데모 자료](https://www.miricanvas.com/v2/design2/v/3aec2313-b6b9-4391-a70b-593a3fb50d28)
+* [최종 발표 자료](https://www.miricanvas.com/v2/design2/v/8fac275b-20a4-4d09-90a7-ea5cdc4365df)
 ## 캠핑처럼 회의 연대기 ⚒️
 * [캠핑처럼 회의록 📆](https://clean-toy-3dc.notion.site/2c52e762b5c480b0bd3ddc360714455d?source=copy_link)
 * [데일리 스크럼](https://clean-toy-3dc.notion.site/2e02e762b5c480ab94c3de04a8bb9d86?source=copy_link)
