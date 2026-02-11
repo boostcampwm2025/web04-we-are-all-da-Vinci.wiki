@@ -72,12 +72,6 @@
 * **15. SEO**
   * [검색엔진에 "우리 모두 다빈치"등록하기 with SEO 최적화](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EA%B2%80%EC%83%89%EC%97%94%EC%A7%84%EC%97%90-%22%EC%9A%B0%EB%A6%AC-%EB%AA%A8%EB%91%90-%EB%8B%A4%EB%B9%88%EC%B9%98%22%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0-with-SEO-%EC%B5%9C%EC%A0%81%ED%99%94)
 
-
-
-
-* **15. 부하 테스트**
-  * [서버 부하 테스트](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/Artillery-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
-
 ## 캠핑처럼 데모 연대기 📣
 * [1주차 데모 자료](https://drive.google.com/file/d/1o_umCskt5zhC8WQZffLDQn3PFdnl8ut8/view?usp=sharing)
 * [2주차 데모 자료](https://www.miricanvas.com/v2/design2/v/02e29c29-569e-4657-afbe-bc9fab325c78)
