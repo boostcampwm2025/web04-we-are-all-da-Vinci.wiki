@@ -45,6 +45,7 @@
   * [라운드 스탠딩 단계의 유령 유저 문제](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%8A%A4%ED%83%A0%EB%94%A9-%ED%8E%98%EC%9D%B4%EC%A6%88%EC%9D%98-%EC%9C%A0%EB%A0%B9-%EC%9C%A0%EC%A0%80-%EB%AC%B8%EC%A0%9C)
   * [새로고침에 대응하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EA%B8%B0)
   * [아이디 비밀번호 없이 유저 식별하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%97%86%EC%9D%B4-%EC%9C%A0%EC%A0%80-%EC%8B%9D%EB%B3%84%ED%95%98%EA%B8%B0)
+  * [재배포 시 웹소켓 연결 대응 및 세션 복구 개선](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9E%AC%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0-%EB%8C%80%EC%9D%91-%EB%B0%8F-%EC%84%B8%EC%85%98-%EB%B3%B5%EA%B5%AC-%EA%B0%9C%EC%84%A0)
 
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
   * [Sentry](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%F0%9F%93%90-Sentry) 
