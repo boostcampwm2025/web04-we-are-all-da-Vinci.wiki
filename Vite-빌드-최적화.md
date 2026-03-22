@@ -1,6 +1,6 @@
 내가 느낀 문제
 
-<img width="1369" height="701" alt="image" src="https://github.com/user-attachments/assets/665732e5-1dec-4892-b4b2-a596b4197339" />
+<img width="900" height="501" alt="image" src="https://github.com/user-attachments/assets/665732e5-1dec-4892-b4b2-a596b4197339" />
 
 
 - 서비스 첫 진입 시(캐시 없음) 초기 로딩이 너무 느림
@@ -182,7 +182,7 @@ npm run preview
 
 <img width="611" height="490" alt="image" src="https://github.com/user-attachments/assets/f729482f-3eb8-4cf3-9bbd-5ebc9655dc45" />
 
-<img width="741" height="595" alt="image" src="https://github.com/user-attachments/assets/16c0e295-c62e-457f-aadc-cfffb918947a" />
+<img width="611" height="490" alt="image" src="https://github.com/user-attachments/assets/16c0e295-c62e-457f-aadc-cfffb918947a" />
 
 
 ### 번들 크기
