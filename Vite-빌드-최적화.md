@@ -1,5 +1,7 @@
 내가 느낀 문제
 
+<img width="1369" height="701" alt="image" src="https://github.com/user-attachments/assets/665732e5-1dec-4892-b4b2-a596b4197339" />
+
 
 - 서비스 첫 진입 시(캐시 없음) 초기 로딩이 너무 느림
 - 네트워크 탭을 확인하니까 너무 많은 파일들이 다 로드된 뒤에 Home이 마운트 되기 때문에 렌더링 속도가 느린 것을 확인
@@ -55,6 +57,8 @@ manualChunks: {
 }
 ```
 
+<img width="465" height="266" alt="image" src="https://github.com/user-attachments/assets/ddead31a-c3ec-4462-bd32-796968c9bae7" />
+
 → 라이브러리를 분리하여 앱 업데이트 시에도 재다운로드 불필요
 
 
@@ -62,6 +66,8 @@ manualChunks: {
 - 해당 파일들은 업데이트가 되지 않으면 파일 명이 바뀌지 않음
 - 이걸 안하면?
     - 브라우저는 같은 페이지에 접속해도 바뀌지 않은 코드들도 초기에 한 번에 전부 다운로드 해야 하는 문제 발생
+
+<img width="359" height="819" alt="image" src="https://github.com/user-attachments/assets/614d6e4d-c663-4109-96a7-c72ca9728f94" />
 
 
 - 내가 manual에 넣지 않은 파일들도 생기는데, 이 번들 결과물은 뭐지?
@@ -173,6 +179,11 @@ npm run preview
 | **LCP** | 2.0초 | **0.9초** | -55% |
 | **TBT** | 50ms | **0ms** | -100% |
 | **Speed Index** | 15.4초 | **1.0초** | -93% |
+
+<img width="611" height="490" alt="image" src="https://github.com/user-attachments/assets/f729482f-3eb8-4cf3-9bbd-5ebc9655dc45" />
+
+<img width="741" height="595" alt="image" src="https://github.com/user-attachments/assets/16c0e295-c62e-457f-aadc-cfffb918947a" />
+
 
 ### 번들 크기
 
