@@ -46,7 +46,7 @@
   * [새로고침에 대응하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EA%B8%B0)
   * [아이디 비밀번호 없이 유저 식별하기](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%97%86%EC%9D%B4-%EC%9C%A0%EC%A0%80-%EC%8B%9D%EB%B3%84%ED%95%98%EA%B8%B0)
   * [웹소켓 유령 플레이어 문제 해결](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9C%A0%EB%A0%B9-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
-  * [웹소켓 세션 cleanup 구조 개선 (재배포 대응)]()
+  * [웹소켓 세션 cleanup 구조 개선 (재배포 대응)](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%84%B8%EC%85%98-cleanup-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
   * [Redis Sorted Set을 활용한 분산 서버 타이머 정합성 해결](https://github.com/boostcampwm2025/web04-we-are-all-da-Vinci/wiki/%ED%83%80%EC%9D%B4%EB%A8%B8-%EA%B0%9C%EC%84%A0)
 
 * **9. 게임 에러, 메트릭 로깅 및 모니터링하기**
